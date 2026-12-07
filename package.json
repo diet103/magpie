@@ -31,7 +31,7 @@
   "devDependencies": {
     "@types/node": "^26.6.6",
     "htmx.org": "^2.0.11",
-    "jose": "^6.2.18",
+    "jose": "^6.2.19",
     "typescript": "^7.0.2"
   }
 }
